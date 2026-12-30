@@ -156,6 +156,18 @@ La plateforme prend en charge 3 langues, avec le RTL pour l'arabe :
 - 🇲🇦 Arabe
 
 ---
+
+## Équipe du projet
+
+Projet réalisé par :
+
+- ANIS KHAIFALLAH
+- OUSSAMA AHAMRI
+- EL BOUDALI HAMZA
+- FATIMA EZZAHRAE EL QACIMI
+- ANAS BAHID
+
+---
 ---
 
 # MyTawjeh — دليل تشغيل المشروع
@@ -314,3 +326,15 @@ My-Tawjihe/
 - 🇫🇷 الفرنسية
 - 🇬🇧 الإنجليزية
 - 🇲🇦 العربية
+
+---
+
+## فريق المشروع
+
+أُنجز هذا المشروع من طرف:
+
+- ANIS KHAIFALLAH
+- OUSSAMA AHAMRI
+- EL BOUDALI HAMZA
+- FATIMA EZZAHRAE EL QACIMI
+- ANAS BAHID
